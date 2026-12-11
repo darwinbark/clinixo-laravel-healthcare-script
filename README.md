@@ -8,6 +8,8 @@
 
 > This repository contains documentation, screenshots and installation notes. The commercial script, with full source code, is licensed at [darwinbark.com/clinixo](https://www.darwinbark.com/clinixo).
 
+[![Clinixo healthcare script video walkthrough - click to play](https://img.youtube.com/vi/ZnzZ3gVqoo0/hqdefault.jpg)](https://www.youtube.com/watch?v=ZnzZ3gVqoo0)
+
 ![Clinixo healthcare marketplace booking platform](https://www.darwinbark.com/assets/uploads/media-uploader/clinixo-healthcare-marketplace-booking-platform.jpg)
 
 ## At a glance
