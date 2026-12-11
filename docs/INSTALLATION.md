@@ -2,6 +2,10 @@
 
 Clinixo installs entirely through the browser. No shell or SSH access is required.
 
+**🎬 Video guide (click to play):**
+
+[![Clinixo healthcare script video walkthrough](https://img.youtube.com/vi/ZnzZ3gVqoo0/hqdefault.jpg)](https://www.youtube.com/watch?v=ZnzZ3gVqoo0)
+
 ## Requirements
 
 - PHP 8.2 or newer with the standard Laravel extensions
