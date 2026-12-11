@@ -3,6 +3,7 @@
 **Clinixo** is a self-hosted Laravel 11 healthcare script for clinics, hospitals and healthcare marketplaces: doctor and clinic management, appointment booking, a multi-vendor provider marketplace, wallet and commissions, and WhatsApp notifications.
 
 **▶ Live demo:** https://clinixo.darwinbark.com
+**🎬 Video walkthrough:** https://www.youtube.com/watch?v=ZnzZ3gVqoo0
 **🛒 Full version, licence & quote:** https://www.darwinbark.com/clinixo
 
 > This repository contains documentation, screenshots and installation notes. The commercial script, with full source code, is licensed at [darwinbark.com/clinixo](https://www.darwinbark.com/clinixo).
